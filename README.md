@@ -311,11 +311,3 @@ Clear all papers and reset the vector store.
 Fetch full chat history for a session.
 
 ---
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-<p align="center">Built with ❤️ by <a href="https://github.com/cookieshop02">cookieshop02</a></p>
